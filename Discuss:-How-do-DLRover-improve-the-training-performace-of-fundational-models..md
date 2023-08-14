@@ -1,1 +1,9 @@
 # How do DLRover improve the training performace of fundational model.
+
+## Optimization of a training job.
+- Automatic profiling and diagnosis of training performance.
+- Automatic adjustment of hyper-parameter about throughput and resource, like the micro-batch size per GPU, the num_workers of dataloader.
+- Automatic wrap policy of FSDP to improve the performance of tensor parallelism.
+- Automatic configuration of tensor and pipeline parallelism.
+
+## Optimization of a GPU cluster.
