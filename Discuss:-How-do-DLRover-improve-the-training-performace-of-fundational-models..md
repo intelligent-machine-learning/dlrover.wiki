@@ -7,3 +7,7 @@
 - Automatic configuration of tensor and pipeline parallelism.
 
 ## Optimization of a GPU cluster.
+
+
+Reference: 
+The introduction of model parallelism https://huggingface.co/transformers/v4.9.2/parallelism.html.
