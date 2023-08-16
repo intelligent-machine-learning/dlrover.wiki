@@ -6,6 +6,8 @@
 - Automatic wrap policy of FSDP to improve the performance of tensor parallelism.
 - Automatic configuration of tensor and pipeline parallelism.
 
+- Autotunning hyper-params, https://www.deepspeed.ai/tutorials/autotuning/
+
 ## Optimization of a GPU cluster.
 
 
