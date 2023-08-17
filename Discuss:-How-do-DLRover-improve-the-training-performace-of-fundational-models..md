@@ -7,6 +7,7 @@
 - Automatic configuration of tensor and pipeline parallelism.
 
 - Autotunning hyper-params, https://www.deepspeed.ai/tutorials/autotuning/
+- Colossal-auto https://arxiv.org/pdf/2302.02599.pdf
 
 ## Optimization of a GPU cluster.
 
